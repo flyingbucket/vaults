@@ -1,0 +1,18 @@
+[submodule "c语言"]
+	path = c语言
+	url = git@github.com:flyingbucket/learn_c.git
+[submodule "StableSR_doc"]
+	path = StableSR_doc
+	url = git@github.com:flyingbucket/StableSR_doc.git
+[submodule "分布式"]
+	path = 分布式
+	url = git@github.com:flyingbucket/distributed-system.git
+[submodule "数理统计2"]
+	path = 数理统计2
+	url = git@github.com:flyingbucket/Mathematical-Statistics-II.git
+[submodule "机器学习与数据挖掘"]
+	path = 机器学习与数据挖掘
+	url = git@github.com:flyingbucket/machine-learning-notes.git
+[submodule "深度学习"]
+	path = 深度学习
+	url = git@github.com:flyingbucket/deep-learning-notes.git
